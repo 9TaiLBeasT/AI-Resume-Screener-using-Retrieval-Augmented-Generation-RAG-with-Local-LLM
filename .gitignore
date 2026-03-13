@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project Specific
+resumes/
+vector_index/
+
+# OS
+.DS_Store
+Thumbs.db
